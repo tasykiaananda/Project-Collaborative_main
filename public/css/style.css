@@ -1,0 +1,39 @@
+.ql-toolbar.ql-snow { 
+    border-top-left-radius: 0.75rem; 
+    border-top-right-radius: 0.75rem; 
+    border-color: #e5e7eb; 
+    background-color: #f9fafb; 
+}
+
+.ql-container.ql-snow { 
+    border-bottom-left-radius: 0.75rem; 
+    border-bottom-right-radius: 0.75rem; 
+    border-color: #e5e7eb; 
+    background-color: #f9fafb; 
+    font-family: inherit; 
+    font-size: 0.875rem; 
+}
+
+.ql-editor { 
+    min-height: 100px; 
+    color: #374151; 
+}
+
+.ql-cursor-flag { 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important; 
+    font-weight: bold !important; 
+    border-radius: 4px !important; 
+}
+
+/* KURSOR DIKEMBALIKAN: Animasi diubah ke transform untuk pergerakan kursor super mulus anti-macet */
+.mouse-cursor { 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    pointer-events: none; 
+    z-index: 9999; 
+    display: flex; 
+    align-items: center; 
+    transition: transform 0.05s linear; 
+    will-change: transform; 
+}
